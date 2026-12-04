@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# 💸 Eat-N-Split
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple React application for splitting bills with friends and tracking shared expenses, built as part of **The Ultimate React Course** by Jonas Schmedtmann.
 
-## Available Scripts
+## Screenshot
 
-In the project directory, you can run:
+### Main Interface
+![Main Interface](https://github.com/user-attachments/assets/e503eeeb-790b-4ccd-a6c2-de4a5a7555ee)
 
-### `npm start`
+### Adding a New Friend
+![Adding a New Friend](https://github.com/user-attachments/assets/91545514-539e-4511-80e8-30e00b74ed4b)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Splitting a Bill
+![Splitting a Bill](https://github.com/user-attachments/assets/236765bb-053a-4ecd-b7a4-9b5486ac08b1)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+- Display a list of friends and their current balances
+- Add new friends with a name and profile image
+- Select and deselect a friend
+- Split a bill between two people
+- Calculate individual expenses
+- Select who paid the bill
+- Update balances dynamically after splitting a bill
+- Display who owes money to whom
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Technologies Used
 
-### `npm run build`
+- React
+- JavaScript (ES6+)
+- JSX
+- CSS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## What I Learned
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Managing state with the `useState` hook
+- Lifting state up
+- Sharing state between components
+- Passing data and callback functions through props
+- Working with controlled components
+- Handling form submissions and user input
+- Updating objects and arrays in state immutably
+- Working with derived state
+- Conditional rendering
+- Managing component selection
+- Resetting component state using the `key` prop
+- Organizing reusable components
+- Understanding one-way data flow in React
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Getting Started
 
-### `npm run eject`
+Install dependencies:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Run the application:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Course Reference
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[The Ultimate React Course – Jonas Schmedtmann](https://www.udemy.com/course/the-ultimate-react-course/)
