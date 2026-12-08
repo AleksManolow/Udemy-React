@@ -79,13 +79,16 @@ export default function App() {
 
   useEffect(
     function () {
-      async function fetckMovies() {
+      const controller = new AbortController();
+
+      async function fetchMovies() {
         try {
           setIsLoading(true);
           setError("");
 
           const res = await fetch(
             `http://www.omdbapi.com/?apikey=${KEY}&s=${query}`,
+            { signal: controller.signal },
           );
 
           if (!res.ok)
@@ -97,18 +100,29 @@ export default function App() {
 
           setMovies(data.Search);
           setIsLoading(false);
+          setError("");
         } catch (err) {
+          if (err.name !== "AbortError") {
+            setError(err.message);
+          }
+
           setError(err.message);
         } finally {
           setIsLoading(false);
         }
       }
+
       if (query.length < 3) {
         setMovies([]);
         setError("");
         return;
       }
-      fetckMovies();
+
+      fetchMovies();
+
+      return function () {
+        controller.abort();
+      };
     },
     [query],
   );
@@ -303,7 +317,11 @@ function MovieDetails({ selectedId, onCloseMovie, onAddWatched, watched }) {
   useEffect(
     function () {
       if (!title) return;
-      document.title = `Movie| ${title}`;
+      document.title = `Movie | ${title}`;
+
+      return function () {
+        document.title = "usePopcorn";
+      };
     },
     [title],
   );
