@@ -1,70 +1,74 @@
-# Getting Started with Create React App
+# 🍿 usePopcorn
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React application for searching movies, viewing detailed movie information, rating movies, and managing a personal watched movies list, built as part of **The Ultimate React Course** by Jonas Schmedtmann.
 
-## Available Scripts
+## Screenshots
 
-In the project directory, you can run:
+### Main Interface
+![Main Interface](https://github.com/user-attachments/assets/a22f81d9-3fa6-4995-9c67-1faee69d6160)
 
-### `npm start`
+### Movie Details and Rating
+![Movie Details and Rating](https://github.com/user-attachments/assets/ccc8bd7c-c5c0-4a3f-bc62-60f3389b8e4f)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Watched Movies List
+![Watched Movies List](https://github.com/user-attachments/assets/a1958fa5-3472-420a-b314-346b27c01307)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+- Search for movies using the OMDb API
+- Display movie details, including IMDb rating, release year, runtime, genre, and plot
+- Rate movies using a reusable star rating component
+- Add movies to a personal watched movies list
+- Remove movies from the watched list
+- Display watched movies statistics
+- Calculate average IMDb ratings, user ratings, and movie runtime
+- Persist watched movies using Local Storage
+- Handle loading states and API errors
+- Support keyboard shortcuts and automatic input focus
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Technologies Used
 
-### `npm run build`
+- React
+- JavaScript (ES6+)
+- JSX
+- CSS
+- OMDb API
+- Local Storage
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## What I Learned
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Managing state with the `useState` hook
+- Handling side effects with the `useEffect` hook
+- Fetching data from external APIs
+- Working with asynchronous JavaScript and `async/await`
+- Handling loading and error states
+- Understanding effect dependencies and cleanup functions
+- Cancelling API requests using `AbortController`
+- Accessing DOM elements with the `useRef` hook
+- Creating and using reusable Custom Hooks
+- Persisting state using Local Storage
+- Working with lazy state initialization
+- Handling keyboard events
+- Component composition and reusability
+- Using the `children` prop
+- Creating a reusable star rating component
+- Working with derived state
+- Understanding component lifecycle and React rendering
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Getting Started
 
-### `npm run eject`
+Install dependencies:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Run the application:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Course Reference
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[The Ultimate React Course – Jonas Schmedtmann](https://www.udemy.com/course/the-ultimate-react-course/)
