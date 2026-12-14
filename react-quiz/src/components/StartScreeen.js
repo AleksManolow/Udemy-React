@@ -1,7 +1,7 @@
 function StartScreeen({ numQuestions, discpatch }) {
   return (
     <div className="start">
-      <h2>Welecome to The React Quez!</h2>
+      <h2>Welecome to The React Quiz!</h2>
       <h3>{numQuestions} questions to test your React mastery</h3>
       <button
         className="btn btn-ui"
