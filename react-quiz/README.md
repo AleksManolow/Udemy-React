@@ -57,25 +57,65 @@ An interactive React quiz application designed to test users' knowledge of React
 - Separating state management logic from UI components
 - Building reusable React components
 
+## API
+
+The application uses **JSON Server** to simulate a REST API and retrieve quiz questions from a local JSON file.
+
+### Base URL
+
+```text
+http://localhost:8000
+```
+
+### Available Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/questions` | Retrieve all quiz questions |
+
+The quiz questions are stored in:
+
+```text
+data/questions.json
+```
+
 ## Getting Started
 
-Install dependencies:
+### 1. Install Dependencies
 
 ```bash
 npm install
 ```
 
-Start the JSON server:
+### 2. Start the JSON Server
+
+Start the local mock REST API:
 
 ```bash
 npm run server
 ```
 
-Run the application in a separate terminal:
+The API will be available at:
+
+```text
+http://localhost:8000/questions
+```
+
+### 3. Start the React Application
+
+Open a separate terminal and run:
 
 ```bash
 npm start
 ```
+
+The application will be available at:
+
+```text
+http://localhost:3000
+```
+
+**Note:** Both the React application and the JSON Server must be running simultaneously for the quiz to work properly.
 
 ## Course Reference
 
