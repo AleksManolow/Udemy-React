@@ -10,7 +10,7 @@
         "lat": 38.727881642324164,
         "lng": -9.140900099907554
       },
-      "id": 73930385
+      "id": "73930385"
     },
     {
       "cityName": "Madrid",
@@ -22,7 +22,7 @@
         "lat": 40.46635901755316,
         "lng": -3.7133789062500004
       },
-      "id": 17806751
+      "id": "17806751"
     },
     {
       "cityName": "Berlin",
@@ -34,7 +34,68 @@
         "lat": 52.53586782505711,
         "lng": 13.376933665713324
       },
-      "id": 98443197
+      "id": "98443197"
+    },
+    {
+      "cityName": "Lourties-Monbrun",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2026-12-22T13:09:02.816Z",
+      "notes": "",
+      "position": {
+        "lat": "43.45348859794593",
+        "lng": "0.5273437500000001"
+      },
+      "id": "KbCSwuJ86Yc"
+    },
+    {
+      "cityName": "Hadjera Zerga",
+      "country": "Algeria",
+      "emoji": "🇩🇿",
+      "date": "2026-12-22T13:18:54.838Z",
+      "notes": "YEsss",
+      "position": {
+        "lat": "35.892120321359016",
+        "lng": "3.8232421875000004"
+      },
+      "id": "Jo6QhamTlsU"
+    },
+    {
+      "cityName": "Tripoli",
+      "country": "Libya",
+      "emoji": "🇱🇾",
+      "date": "2026-12-22T13:19:07.393Z",
+      "notes": "Noooooo",
+      "position": {
+        "lat": "32.79031387748449",
+        "lng": "13.227539062500002"
+      },
+      "id": "zCIkUtdoLbs"
+    },
+    {
+      "cityName": "Kropyvnytskyy Raion",
+      "country": "Ukraine",
+      "emoji": "🇺🇦",
+      "date": "2026-12-22T13:21:50.671Z",
+      "notes": "",
+      "position": {
+        "lat": "48.403862214205596",
+        "lng": "32.43164062500001"
+      },
+      "id": "vbAYxYcEbrE"
+    },
+    {
+      "cityName": "Giza",
+      "country": "Egypt",
+      "emoji": "🇪🇬",
+      "date": "2026-12-22T13:23:10.700Z",
+      "notes": "Test",
+      "position": {
+        "lat": "29.542605920936314",
+        "lng": "31.464843750000004"
+      },
+      "id": "hollyIGj76c"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
