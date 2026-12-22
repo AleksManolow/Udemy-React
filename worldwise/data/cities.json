@@ -37,30 +37,6 @@
       "id": "98443197"
     },
     {
-      "cityName": "Lourties-Monbrun",
-      "country": "France",
-      "emoji": "🇫🇷",
-      "date": "2026-12-22T13:09:02.816Z",
-      "notes": "",
-      "position": {
-        "lat": "43.45348859794593",
-        "lng": "0.5273437500000001"
-      },
-      "id": "KbCSwuJ86Yc"
-    },
-    {
-      "cityName": "Hadjera Zerga",
-      "country": "Algeria",
-      "emoji": "🇩🇿",
-      "date": "2026-12-22T13:18:54.838Z",
-      "notes": "YEsss",
-      "position": {
-        "lat": "35.892120321359016",
-        "lng": "3.8232421875000004"
-      },
-      "id": "Jo6QhamTlsU"
-    },
-    {
       "cityName": "Tripoli",
       "country": "Libya",
       "emoji": "🇱🇾",
